@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17251f">
+  <title>Goodfind - Black Friday, checked</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="main.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="./" aria-label="Goodfind home">
+      <span class="brand-mark" aria-hidden="true">g</span>
+      <span>goodfind<span class="brand-dot">.</span></span>
+    </a>
+    <p class="top-note"><span class="live-dot"></span> No hype. Just the price and its proof.</p>
+    <a class="about-link" href="#method">How we check <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="page-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> BLACK FRIDAY / CYBER MONDAY 2026</p>
+        <h1 id="page-title">Find the deal.<br><span>Skip the noise.</span></h1>
+        <p class="hero-intro">A short list of real offers, checked against named stores and deal desks. We show the regular price, the discount, and whether the sale looks like a real low.</p>
+        <div class="hero-meta">
+          <span class="check-stamp"><span aria-hidden="true">✓</span> Prices checked Nov 28, 2026 · 12:45 UTC</span>
+          <span class="quiet-note">US stores · prices in USD</span>
+        </div>
+      </div>
+      <div class="hero-aside">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="orbit-center"><span>GOOD</span><strong>↓</strong><span>PRICE</span></div>
+        <div class="orbit-label orbit-label-top">less scroll</div>
+        <div class="orbit-label orbit-label-bottom">more proof</div>
+        <div class="hero-numbers"><strong id="hero-deal-count">20</strong><span>offers worth<br>a closer look</span></div>
+      </div>
+    </section>
+
+    <section class="market-strip" aria-label="Deal finder summary">
+      <div><span class="strip-number" id="summary-deals">20</span><span class="strip-label">checked offers</span></div>
+      <div><span class="strip-number" id="summary-stores">4</span><span class="strip-label">named retailers</span></div>
+      <div><span class="strip-number" id="summary-lows">3</span><span class="strip-label">editor-marked lows</span></div>
+      <p class="strip-aside">The biggest markdown is not always the best buy.</p>
+    </section>
+
+    <section class="finder" aria-labelledby="finder-title">
+      <div class="finder-heading">
+        <div>
+          <p class="eyebrow dark-eyebrow">THE SHORTLIST</p>
+          <h2 id="finder-title">Offers, with receipts.</h2>
+        </div>
+        <p class="results-count" id="results-count" aria-live="polite"></p>
+      </div>
+      <form class="filters" id="filters">
+        <label class="search-control">
+          <span class="control-label">Search</span>
+          <span class="search-field"><span class="search-icon" aria-hidden="true"></span><input id="search" type="search" placeholder="Product, store, or category" autocomplete="off"></span>
+        </label>
+        <label>
+          <span class="control-label">Category</span>
+          <select id="category"><option value="">All categories</option></select>
+        </label>
+        <label>
+          <span class="control-label">Store</span>
+          <select id="store"><option value="">All stores</option></select>
+        </label>
+        <label>
+          <span class="control-label">Discount</span>
+          <select id="discount">
+            <option value="0">Any discount</option>
+            <option value="20">20% or more</option>
+            <option value="30">30% or more</option>
+            <option value="40">40% or more</option>
+            <option value="50">50% or more</option>
+          </select>
+        </label>
+        <label>
+          <span class="control-label">Sort by</span>
+          <select id="sort">
+            <option value="signal">Best signal</option>
+            <option value="discount">Biggest discount</option>
+            <option value="price">Lowest price</option>
+          </select>
+        </label>
+      </form>
+
+      <div class="active-filters" id="active-filters" hidden>
+        <span id="active-filter-text"></span>
+        <button type="button" id="clear-filters">Clear filters <span aria-hidden="true">×</span></button>
+      </div>
+      <div class="deal-grid" id="deal-grid" aria-live="polite"></div>
+      <p class="empty-state" id="empty-state" hidden>No offers match those filters. Try a broader search.</p>
+    </section>
+
+    <section class="method" id="method" aria-labelledby="method-title">
+      <div class="method-mark" aria-hidden="true">?</div>
+      <div>
+        <p class="eyebrow dark-eyebrow">A NOTE ON THE NUMBERS</p>
+        <h2 id="method-title">A sale tag is not proof.</h2>
+        <p>Every price here was read from the linked store listing or a named-store deal roundup on Nov 28, 2026. A "price low" label only appears where that source says so. Other markdowns are measured against the source's listed regular price; without price-history evidence, we say that plainly.</p>
+      </div>
+      <a href="#finder-title" class="back-top">Back to offers <span aria-hidden="true">↑</span></a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="brand footer-brand" href="./"><span class="brand-mark" aria-hidden="true">g</span><span>goodfind<span class="brand-dot">.</span></span></a>
+    <span>Independent shortlist. Always verify the final price at checkout.</span>
+    <span>Updated Nov 28, 2026</span>
+  </footer>
+</body>
+</html>
