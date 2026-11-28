@@ -1,5 +1,5 @@
 [
   { "file": "1-goodfind-cover.jpg", "path": "/", "viewport": { "width": 1280, "height": 1150 } },
-  { "file": "2-toys-filter.jpg", "path": "/?category=Toys#finder-title", "viewport": { "width": 1280, "height": 1150 } },
+  { "file": "2-toys-filter.jpg", "path": "/?category=Toys", "viewport": { "width": 1280, "height": 1300 } },
   { "file": "3-goodfind-phone.png", "path": "/", "viewport": { "width": 390, "height": 1280 } }
 ]

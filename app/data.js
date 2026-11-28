@@ -2,7 +2,7 @@
 // "was" is the roundup's listed regular price, not a claim about a verified price-history chart.
 const guide = {
   publisher: "Tom's Guide",
-  checked: "2026-11-28T12:45:00Z",
+  checked: "2026-11-28T12:58:16Z",
   roundup: "Black Friday 2026 deals",
   roundupUrl: "https://www.tomsguide.com/black-friday-deals-and-sales",
 };
@@ -236,6 +236,19 @@ export const deals = [
     signal: "Listed markdown",
     signalType: "listed",
     evidence: "The roundup lists $98 against a $209 regular price; no price-history claim.",
+  },
+  {
+    id: "lego-yoda-bust",
+    title: "LEGO Star Wars Yoda Bust",
+    store: "Amazon",
+    category: "Toys",
+    price: 28,
+    was: 39,
+    url: "https://www.amazon.com/dp/B0FMYZ1H2L",
+    ...legoLive,
+    signal: "Listed markdown",
+    signalType: "listed",
+    evidence: "The roundup lists $28 against $39; no price-history claim.",
   },
   {
     id: "lego-millennium-falcon",
